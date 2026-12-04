@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T13:33:15.527848+00:00",
+  "checkedAt": "2026-12-04T19:46:25.389737+00:00",
   "jobs": [
     {
       "id": "https://estagio-e-trainee-infnet.gupy.io/jobs/12540405",
@@ -14,32 +14,12 @@
       "talentPool": false,
       "sourceUrl": "https://estagio-e-trainee-infnet.gupy.io/jobs/12540405",
       "applyUrl": "https://estagio-e-trainee-infnet.gupy.io/jobs/12540405",
-      "checkedAt": "2026-12-03T13:33:15.527848+00:00",
+      "checkedAt": "2026-12-04T19:46:25.389737+00:00",
       "publishedAt": "2026-09-21",
       "deadline": "2026-12-21",
       "status": "active",
       "statusLabel": "Inscrições disponíveis",
       "warning": "Confira na candidatura as restrições de residência e eventuais encontros presenciais."
-    },
-    {
-      "id": "https://redeverbita.gupy.io/jobs/12770247",
-      "title": "Estágio em TI - Uniacademia - JF/MG",
-      "company": "Rede Verbita de Educação",
-      "city": "Juiz de Fora",
-      "mode": "Presencial",
-      "scope": "local",
-      "salary": null,
-      "summary": "Prestar suporte técnico a coordenadores, professores, alunos e colaboradores técnico-administrativos; Realizar o atendimento e registro de chamados de Tecnologia da Informação, efetuando diagnósticos e solucionando ocorrências relacionadas a hardware e software; Auxiliar na instalação,…",
-      "description": "Descrição da vaga Prestar suporte técnico aos coordenadores, professores, alunos e colaboradores técnico-administrativos do Campus Arnaldo Janssen, realizando atendimento às demandas relacionadas à Tecnologia da Informação, incluindo infraestrutura, sistemas e recursos audiovisuais. Atuar na identificação e resolução de problemas técnicos, contribuindo para a continuidade e o pleno funcionamento das atividades acadêmicas e administrativas da instituição. Responsabilidades e atribuições Prestar suporte técnico a coordenadores, professores, alunos e colaboradores técnico-administrativos; Realizar o atendimento e registro de chamados de Tecnologia da Informação, efetuando diagnósticos e solucionando ocorrências relacionadas a hardware e software; Auxiliar na instalação, configuração e manutenção de computadores, impressoras e demais equipamentos de TI; Apoiar a administração básica da infraestrutura de rede e dos recursos de conectividade à internet; Prestar suporte aos sistemas institucionais utilizados nas atividades acadêmicas e administrativas; Executar suporte aos recursos audiovisuais, incluindo montagem, operação e desmontagem de equipamentos para aulas, eventos e reuniões; Contribuir para a organização, controle patrimonial e conservação dos equipamentos de Tecnologia da Informação e audiovisual; Apoiar a execução de manutenções preventivas e atualizações de sistemas, equipamentos e recursos tecnológicos; Colaborar com a equipe de TI na identificação e implementação de melhorias nos processos e serviços tecnológicos da instituição. Requisitos e qualificações Formação: Estar cursando Ensino Superior em Sistemas de Informação, Ciência da Computação, Análise e Desenvolvimento de Sistemas ou áreas correlatas à Tecnologia da Informação. Habilidades Requeridas: • Organização e atenção aos detalhes na execução das atividades; • Boa comunicação interpessoal e habilidade para atendimento ao público; • Organização, atenção aos detalhes e senso de priorização de demandas; • Proatividade, comprometimento e interesse em aprendizagem contínua; • Capacidade de trabalho em equipe e colaboração com diferentes áreas da instituição. Conhecimento Técnico: • Conhecimentos em manutenção básica de hardware, incluindo montagem, limpeza preventiva e substituição de componentes; • Habilidade para instalação, configuração e suporte a sistemas operacionais Windows; • Conhecimentos em instalação, atualização e suporte a softwares e aplicações corporativas; • Noções de redes de computadores, abrangendo protocolos TCP/IP, conectividade Wi-Fi e cabeamento estruturado; • Capacidade para configuração e suporte a impressoras e demais dispositivos periféricos; • Familiaridade com sistemas acadêmicos e administrativos, prestando suporte aos usuários quando necessário; • Conhecimentos básicos na operação, configuração e suporte a equipamentos audiovisuais, como projetores, caixas de som, microfones e sistemas de apresentação; • Noções de segurança da informação, incluindo utilização de antivírus, realização de backups e adoção de boas práticas de segurança digital. Informações adicionais Local de Trabalho: UniAcademia. Unidade: Juiz de Fora/MG. Segmento: Tecnologia da Informação. Carga Horária: 150 horas mensais. Horários: Segunda a Sexta, das 17h00 ás 23h00. Contratação: Contrato - 100% presencial. Bolsa de Estágio: R$1.105,26. Benefícios & Parcerias: * Vale Transporte. * Parceria com Totalpass (Custeado pelo colaborador). * Seguro de Vida.",
-      "talentPool": false,
-      "sourceUrl": "https://redeverbita.gupy.io/jobs/12770247",
-      "applyUrl": "https://redeverbita.gupy.io/jobs/12770247",
-      "checkedAt": "2026-12-03T13:33:15.527848+00:00",
-      "publishedAt": "2026-10-22",
-      "deadline": "2026-12-21",
-      "status": "active",
-      "statusLabel": "Inscrições disponíveis",
-      "warning": ""
     },
     {
       "id": "https://domo.gupy.io/jobs/12562352",
@@ -54,7 +34,7 @@
       "talentPool": false,
       "sourceUrl": "https://domo.gupy.io/jobs/12562352",
       "applyUrl": "https://domo.gupy.io/jobs/12562352",
-      "checkedAt": "2026-12-03T13:33:15.527848+00:00",
+      "checkedAt": "2026-12-04T19:46:25.389737+00:00",
       "publishedAt": "2026-09-22",
       "deadline": "2026-09-24",
       "status": "expired",
@@ -74,7 +54,7 @@
       "talentPool": false,
       "sourceUrl": "https://domo.gupy.io/jobs/12597003",
       "applyUrl": "https://domo.gupy.io/jobs/12597003",
-      "checkedAt": "2026-12-03T13:33:15.527848+00:00",
+      "checkedAt": "2026-12-04T19:46:25.389737+00:00",
       "publishedAt": "2026-09-25",
       "deadline": "2026-10-16",
       "status": "expired",
@@ -99,7 +79,8 @@
       "deadline": "2026-01-31",
       "status": "expired",
       "statusLabel": "Prazo informado encerrado",
-      "warning": ""
+      "warning": "",
+      "verificationError": "Página sem dados estruturados de vaga; revisão necessária"
     },
     {
       "id": "https://atracaodetalentos.totvs.app/guiando/22/banco-de-talentos-estagio-em-desenvolvimento",
@@ -119,7 +100,8 @@
       "deadline": "2025-12-31",
       "status": "expired",
       "statusLabel": "Prazo informado encerrado",
-      "warning": ""
+      "warning": "",
+      "verificationError": "Página sem dados estruturados de vaga; revisão necessária"
     },
     {
       "id": "https://atracaodetalentos.totvs.app/guiando/23/banco-de-talentos-estagio-em-infraestrutura",
@@ -139,7 +121,8 @@
       "deadline": "2026-01-31",
       "status": "expired",
       "statusLabel": "Prazo informado encerrado",
-      "warning": ""
+      "warning": "",
+      "verificationError": "Página sem dados estruturados de vaga; revisão necessária"
     },
     {
       "id": "https://institutoeldorado.gupy.io/jobs/12601828",
@@ -154,7 +137,7 @@
       "talentPool": false,
       "sourceUrl": "https://institutoeldorado.gupy.io/jobs/12601828",
       "applyUrl": "https://institutoeldorado.gupy.io/jobs/12601828",
-      "checkedAt": "2026-12-03T13:33:15.527848+00:00",
+      "checkedAt": "2026-12-04T19:46:25.389737+00:00",
       "publishedAt": "2026-10-02",
       "deadline": "2026-11-24",
       "status": "expired",
@@ -174,12 +157,32 @@
       "talentPool": false,
       "sourceUrl": "https://redeverbita.gupy.io/jobs/11428209",
       "applyUrl": "https://redeverbita.gupy.io/jobs/11428209",
-      "checkedAt": "2026-12-03T13:33:15.527848+00:00",
+      "checkedAt": "2026-12-04T19:46:25.389737+00:00",
       "publishedAt": "2026-06-03",
       "deadline": "2026-10-30",
       "status": "expired",
       "statusLabel": "Prazo informado encerrado",
       "warning": "O título indica estágio, mas o texto menciona contratação CLT. Confirme o vínculo com a empresa."
+    },
+    {
+      "id": "https://redeverbita.gupy.io/jobs/12770247",
+      "title": "Estágio em TI - Uniacademia - JF/MG",
+      "company": "Rede Verbita de Educação",
+      "city": "Juiz de Fora",
+      "mode": "Presencial",
+      "scope": "local",
+      "salary": null,
+      "summary": "Prestar suporte técnico a coordenadores, professores, alunos e colaboradores técnico-administrativos; Realizar o atendimento e registro de chamados de Tecnologia da Informação, efetuando diagnósticos e solucionando ocorrências relacionadas a hardware e software; Auxiliar na instalação,…",
+      "description": "Descrição da vaga Prestar suporte técnico aos coordenadores, professores, alunos e colaboradores técnico-administrativos do Campus Arnaldo Janssen, realizando atendimento às demandas relacionadas à Tecnologia da Informação, incluindo infraestrutura, sistemas e recursos audiovisuais. Atuar na identificação e resolução de problemas técnicos, contribuindo para a continuidade e o pleno funcionamento das atividades acadêmicas e administrativas da instituição. Responsabilidades e atribuições Prestar suporte técnico a coordenadores, professores, alunos e colaboradores técnico-administrativos; Realizar o atendimento e registro de chamados de Tecnologia da Informação, efetuando diagnósticos e solucionando ocorrências relacionadas a hardware e software; Auxiliar na instalação, configuração e manutenção de computadores, impressoras e demais equipamentos de TI; Apoiar a administração básica da infraestrutura de rede e dos recursos de conectividade à internet; Prestar suporte aos sistemas institucionais utilizados nas atividades acadêmicas e administrativas; Executar suporte aos recursos audiovisuais, incluindo montagem, operação e desmontagem de equipamentos para aulas, eventos e reuniões; Contribuir para a organização, controle patrimonial e conservação dos equipamentos de Tecnologia da Informação e audiovisual; Apoiar a execução de manutenções preventivas e atualizações de sistemas, equipamentos e recursos tecnológicos; Colaborar com a equipe de TI na identificação e implementação de melhorias nos processos e serviços tecnológicos da instituição. Requisitos e qualificações Formação: Estar cursando Ensino Superior em Sistemas de Informação, Ciência da Computação, Análise e Desenvolvimento de Sistemas ou áreas correlatas à Tecnologia da Informação. Habilidades Requeridas: • Organização e atenção aos detalhes na execução das atividades; • Boa comunicação interpessoal e habilidade para atendimento ao público; • Organização, atenção aos detalhes e senso de priorização de demandas; • Proatividade, comprometimento e interesse em aprendizagem contínua; • Capacidade de trabalho em equipe e colaboração com diferentes áreas da instituição. Conhecimento Técnico: • Conhecimentos em manutenção básica de hardware, incluindo montagem, limpeza preventiva e substituição de componentes; • Habilidade para instalação, configuração e suporte a sistemas operacionais Windows; • Conhecimentos em instalação, atualização e suporte a softwares e aplicações corporativas; • Noções de redes de computadores, abrangendo protocolos TCP/IP, conectividade Wi-Fi e cabeamento estruturado; • Capacidade para configuração e suporte a impressoras e demais dispositivos periféricos; • Familiaridade com sistemas acadêmicos e administrativos, prestando suporte aos usuários quando necessário; • Conhecimentos básicos na operação, configuração e suporte a equipamentos audiovisuais, como projetores, caixas de som, microfones e sistemas de apresentação; • Noções de segurança da informação, incluindo utilização de antivírus, realização de backups e adoção de boas práticas de segurança digital. Informações adicionais Local de Trabalho: UniAcademia. Unidade: Juiz de Fora/MG. Segmento: Tecnologia da Informação. Carga Horária: 150 horas mensais. Horários: Segunda a Sexta, das 17h00 ás 23h00. Contratação: Contrato - 100% presencial. Bolsa de Estágio: R$1.105,26. Benefícios & Parcerias: * Vale Transporte. * Parceria com Totalpass (Custeado pelo colaborador). * Seguro de Vida.",
+      "talentPool": false,
+      "sourceUrl": "https://redeverbita.gupy.io/jobs/12770247",
+      "applyUrl": "https://redeverbita.gupy.io/jobs/12770247",
+      "checkedAt": "2026-12-04T19:46:25.389737+00:00",
+      "publishedAt": "2026-10-22",
+      "deadline": "2026-12-21",
+      "status": "closed",
+      "statusLabel": "Inscrições encerradas",
+      "warning": ""
     },
     {
       "id": "https://spcbrasil.gupy.io/jobs/12165661",
@@ -194,7 +197,7 @@
       "talentPool": false,
       "sourceUrl": "https://spcbrasil.gupy.io/jobs/12165661",
       "applyUrl": "https://spcbrasil.gupy.io/jobs/12165661",
-      "checkedAt": "2026-12-03T13:33:15.527848+00:00",
+      "checkedAt": "2026-12-04T19:46:25.389737+00:00",
       "publishedAt": "2026-09-03",
       "deadline": "2026-10-03",
       "status": "expired",
@@ -207,14 +210,14 @@
       "name": "Guiando",
       "url": "https://atracaodetalentos.totvs.app/guiando/extended",
       "status": "ok",
-      "candidates": 5,
+      "candidates": 0,
       "message": ""
     },
     {
       "name": "Rede Verbita",
       "url": "https://redeverbita.gupy.io/",
       "status": "ok",
-      "candidates": 1,
+      "candidates": 0,
       "message": ""
     },
     {
@@ -269,24 +272,27 @@
       "name": "Nerdin — estágios e início de carreira",
       "url": "https://www.nerdin.com.br/vagas-estagio-junior.php",
       "status": "ok",
-      "leads": 1,
+      "leads": 2,
       "pages": 4,
       "message": ""
     },
     {
       "name": "Anúncio: https://atracaodetalentos.totvs.app/guiando/21/banco-de-talentos-estagio-em-banco-de-dados",
       "url": "https://atracaodetalentos.totvs.app/guiando/21/banco-de-talentos-estagio-em-banco-de-dados",
-      "status": "ok"
+      "status": "error",
+      "message": "Página sem dados estruturados de vaga; revisão necessária"
     },
     {
       "name": "Anúncio: https://atracaodetalentos.totvs.app/guiando/22/banco-de-talentos-estagio-em-desenvolvimento",
       "url": "https://atracaodetalentos.totvs.app/guiando/22/banco-de-talentos-estagio-em-desenvolvimento",
-      "status": "ok"
+      "status": "error",
+      "message": "Página sem dados estruturados de vaga; revisão necessária"
     },
     {
       "name": "Anúncio: https://atracaodetalentos.totvs.app/guiando/23/banco-de-talentos-estagio-em-infraestrutura",
       "url": "https://atracaodetalentos.totvs.app/guiando/23/banco-de-talentos-estagio-em-infraestrutura",
-      "status": "ok"
+      "status": "error",
+      "message": "Página sem dados estruturados de vaga; revisão necessária"
     },
     {
       "name": "Anúncio: https://domo.gupy.io/jobs/12562352",
@@ -324,30 +330,29 @@
       "status": "ok"
     },
     {
-      "name": "Anúncio: https://atracaodetalentos.totvs.app/guiando/24/banco-de-talentos-estagio-em-backoffice",
-      "url": "https://atracaodetalentos.totvs.app/guiando/24/banco-de-talentos-estagio-em-backoffice",
-      "status": "ok"
-    },
-    {
-      "name": "Anúncio: https://atracaodetalentos.totvs.app/guiando/25/banco-de-talentos-estagio-em-onboarding",
-      "url": "https://atracaodetalentos.totvs.app/guiando/25/banco-de-talentos-estagio-em-onboarding",
-      "status": "ok"
-    },
-    {
       "name": "Anúncio: https://unimedjf.gupy.io/jobs/12266810",
       "url": "https://unimedjf.gupy.io/jobs/12266810",
       "status": "error",
       "message": "Página sem dados estruturados de vaga; revisão necessária"
     },
     {
-      "name": "Anúncio: https://unimedjf.gupy.io/jobs/12920372",
-      "url": "https://unimedjf.gupy.io/jobs/12920372",
+      "name": "Anúncio: https://unimedjf.gupy.io/jobs/12912481",
+      "url": "https://unimedjf.gupy.io/jobs/12912481",
       "status": "error",
       "message": "Página sem dados estruturados de vaga; revisão necessária"
     }
   ],
   "discovery": {
     "nerdin": [
+      {
+        "title": "Estagiario de Anotação de Dados",
+        "company": "STRINGHINI VAREJO INTELIGENTE",
+        "discoverySource": "Nerdin",
+        "discoveryUrl": "https://www.nerdin.com.br/vaga_emprego/vaga-estagiario-de-anotacao-de-dados-101062.php",
+        "mode": "Remoto",
+        "directUrls": [],
+        "resolved": false
+      },
       {
         "title": "Estágio: Dados e Inteligência Artificial",
         "company": "INFNET",
@@ -360,6 +365,6 @@
         "resolved": false
       }
     ],
-    "unresolved": 1
+    "unresolved": 2
   }
 }
