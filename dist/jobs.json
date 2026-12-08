@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T00:34:28.670217+00:00",
+  "checkedAt": "2026-12-08T22:27:17.192855+00:00",
   "jobs": [
     {
       "id": "https://estagio-e-trainee-infnet.gupy.io/jobs/12540405",
@@ -14,7 +14,7 @@
       "talentPool": false,
       "sourceUrl": "https://estagio-e-trainee-infnet.gupy.io/jobs/12540405",
       "applyUrl": "https://estagio-e-trainee-infnet.gupy.io/jobs/12540405",
-      "checkedAt": "2026-12-08T00:34:28.670217+00:00",
+      "checkedAt": "2026-12-08T22:27:17.192855+00:00",
       "publishedAt": "2026-09-21",
       "deadline": "2026-12-21",
       "status": "active",
@@ -34,7 +34,7 @@
       "talentPool": false,
       "sourceUrl": "https://domo.gupy.io/jobs/12562352",
       "applyUrl": "https://domo.gupy.io/jobs/12562352",
-      "checkedAt": "2026-12-08T00:34:28.670217+00:00",
+      "checkedAt": "2026-12-08T22:27:17.192855+00:00",
       "publishedAt": "2026-09-22",
       "deadline": "2026-09-24",
       "status": "expired",
@@ -54,7 +54,7 @@
       "talentPool": false,
       "sourceUrl": "https://domo.gupy.io/jobs/12597003",
       "applyUrl": "https://domo.gupy.io/jobs/12597003",
-      "checkedAt": "2026-12-08T00:34:28.670217+00:00",
+      "checkedAt": "2026-12-08T22:27:17.192855+00:00",
       "publishedAt": "2026-09-25",
       "deadline": "2026-10-16",
       "status": "expired",
@@ -137,7 +137,7 @@
       "talentPool": false,
       "sourceUrl": "https://institutoeldorado.gupy.io/jobs/12601828",
       "applyUrl": "https://institutoeldorado.gupy.io/jobs/12601828",
-      "checkedAt": "2026-12-08T00:34:28.670217+00:00",
+      "checkedAt": "2026-12-08T22:27:17.192855+00:00",
       "publishedAt": "2026-10-02",
       "deadline": "2026-11-24",
       "status": "expired",
@@ -157,7 +157,7 @@
       "talentPool": false,
       "sourceUrl": "https://redeverbita.gupy.io/jobs/11428209",
       "applyUrl": "https://redeverbita.gupy.io/jobs/11428209",
-      "checkedAt": "2026-12-08T00:34:28.670217+00:00",
+      "checkedAt": "2026-12-08T22:27:17.192855+00:00",
       "publishedAt": "2026-06-03",
       "deadline": "2026-10-30",
       "status": "expired",
@@ -177,7 +177,7 @@
       "talentPool": false,
       "sourceUrl": "https://redeverbita.gupy.io/jobs/12770247",
       "applyUrl": "https://redeverbita.gupy.io/jobs/12770247",
-      "checkedAt": "2026-12-08T00:34:28.670217+00:00",
+      "checkedAt": "2026-12-08T22:27:17.192855+00:00",
       "publishedAt": "2026-10-22",
       "deadline": "2026-12-21",
       "status": "closed",
@@ -197,7 +197,7 @@
       "talentPool": false,
       "sourceUrl": "https://spcbrasil.gupy.io/jobs/12165661",
       "applyUrl": "https://spcbrasil.gupy.io/jobs/12165661",
-      "checkedAt": "2026-12-08T00:34:28.670217+00:00",
+      "checkedAt": "2026-12-08T22:27:17.192855+00:00",
       "publishedAt": "2026-09-03",
       "deadline": "2026-10-03",
       "status": "expired",
@@ -224,7 +224,7 @@
       "name": "Unimed Juiz de Fora",
       "url": "https://unimedjf.gupy.io/",
       "status": "ok",
-      "candidates": 2,
+      "candidates": 0,
       "message": ""
     },
     {
@@ -328,18 +328,6 @@
       "name": "Anúncio: https://spcbrasil.gupy.io/jobs/12165661",
       "url": "https://spcbrasil.gupy.io/jobs/12165661",
       "status": "ok"
-    },
-    {
-      "name": "Anúncio: https://unimedjf.gupy.io/jobs/12266810",
-      "url": "https://unimedjf.gupy.io/jobs/12266810",
-      "status": "error",
-      "message": "Página sem dados estruturados de vaga; revisão necessária"
-    },
-    {
-      "name": "Anúncio: https://unimedjf.gupy.io/jobs/12912481",
-      "url": "https://unimedjf.gupy.io/jobs/12912481",
-      "status": "error",
-      "message": "Página sem dados estruturados de vaga; revisão necessária"
     }
   ],
   "discovery": {
