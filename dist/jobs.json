@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T18:55:20.035425+00:00",
+  "checkedAt": "2026-12-30T23:24:31.296127+00:00",
   "jobs": [
     {
       "id": "https://estagio-e-trainee-infnet.gupy.io/jobs/12540405",
@@ -14,7 +14,7 @@
       "talentPool": false,
       "sourceUrl": "https://estagio-e-trainee-infnet.gupy.io/jobs/12540405",
       "applyUrl": "https://estagio-e-trainee-infnet.gupy.io/jobs/12540405",
-      "checkedAt": "2026-12-29T18:55:20.035425+00:00",
+      "checkedAt": "2026-12-30T23:24:31.296127+00:00",
       "publishedAt": "2026-09-21",
       "deadline": "2027-03-26",
       "status": "active",
@@ -34,7 +34,7 @@
       "talentPool": false,
       "sourceUrl": "https://domo.gupy.io/jobs/12562352",
       "applyUrl": "https://domo.gupy.io/jobs/12562352",
-      "checkedAt": "2026-12-29T18:55:20.035425+00:00",
+      "checkedAt": "2026-12-30T23:24:31.296127+00:00",
       "publishedAt": "2026-09-22",
       "deadline": "2026-09-24",
       "status": "expired",
@@ -54,7 +54,7 @@
       "talentPool": false,
       "sourceUrl": "https://domo.gupy.io/jobs/12597003",
       "applyUrl": "https://domo.gupy.io/jobs/12597003",
-      "checkedAt": "2026-12-29T18:55:20.035425+00:00",
+      "checkedAt": "2026-12-30T23:24:31.296127+00:00",
       "publishedAt": "2026-09-25",
       "deadline": "2026-10-16",
       "status": "expired",
@@ -80,7 +80,7 @@
       "status": "expired",
       "statusLabel": "Prazo informado encerrado",
       "warning": "",
-      "verificationError": "robots.txt indisponível; consulta adiada"
+      "verificationError": "Página sem dados estruturados de vaga; revisão necessária"
     },
     {
       "id": "https://atracaodetalentos.totvs.app/guiando/22/banco-de-talentos-estagio-em-desenvolvimento",
@@ -101,7 +101,7 @@
       "status": "expired",
       "statusLabel": "Prazo informado encerrado",
       "warning": "",
-      "verificationError": "robots.txt indisponível; consulta adiada"
+      "verificationError": "Página sem dados estruturados de vaga; revisão necessária"
     },
     {
       "id": "https://atracaodetalentos.totvs.app/guiando/23/banco-de-talentos-estagio-em-infraestrutura",
@@ -122,7 +122,7 @@
       "status": "expired",
       "statusLabel": "Prazo informado encerrado",
       "warning": "",
-      "verificationError": "robots.txt indisponível; consulta adiada"
+      "verificationError": "Página sem dados estruturados de vaga; revisão necessária"
     },
     {
       "id": "https://institutoeldorado.gupy.io/jobs/12601828",
@@ -137,7 +137,7 @@
       "talentPool": false,
       "sourceUrl": "https://institutoeldorado.gupy.io/jobs/12601828",
       "applyUrl": "https://institutoeldorado.gupy.io/jobs/12601828",
-      "checkedAt": "2026-12-29T18:55:20.035425+00:00",
+      "checkedAt": "2026-12-30T23:24:31.296127+00:00",
       "publishedAt": "2026-10-02",
       "deadline": "2026-11-24",
       "status": "expired",
@@ -157,7 +157,7 @@
       "talentPool": false,
       "sourceUrl": "https://redeverbita.gupy.io/jobs/11428209",
       "applyUrl": "https://redeverbita.gupy.io/jobs/11428209",
-      "checkedAt": "2026-12-29T18:55:20.035425+00:00",
+      "checkedAt": "2026-12-30T23:24:31.296127+00:00",
       "publishedAt": "2026-06-03",
       "deadline": "2026-10-30",
       "status": "expired",
@@ -177,7 +177,7 @@
       "talentPool": false,
       "sourceUrl": "https://redeverbita.gupy.io/jobs/12770247",
       "applyUrl": "https://redeverbita.gupy.io/jobs/12770247",
-      "checkedAt": "2026-12-29T18:55:20.035425+00:00",
+      "checkedAt": "2026-12-30T23:24:31.296127+00:00",
       "publishedAt": "2026-10-22",
       "deadline": "2026-12-21",
       "status": "expired",
@@ -197,7 +197,7 @@
       "talentPool": false,
       "sourceUrl": "https://spcbrasil.gupy.io/jobs/12165661",
       "applyUrl": "https://spcbrasil.gupy.io/jobs/12165661",
-      "checkedAt": "2026-12-29T18:55:20.035425+00:00",
+      "checkedAt": "2026-12-30T23:24:31.296127+00:00",
       "publishedAt": "2026-09-03",
       "deadline": "2026-10-03",
       "status": "expired",
@@ -209,8 +209,9 @@
     {
       "name": "Guiando",
       "url": "https://atracaodetalentos.totvs.app/guiando/extended",
-      "status": "error",
-      "message": "robots.txt indisponível; consulta adiada"
+      "status": "ok",
+      "candidates": 0,
+      "message": ""
     },
     {
       "name": "Rede Verbita",
@@ -271,7 +272,7 @@
       "name": "Nerdin — estágios e início de carreira",
       "url": "https://www.nerdin.com.br/vagas-estagio-junior.php",
       "status": "ok",
-      "leads": 3,
+      "leads": 4,
       "pages": 5,
       "message": ""
     },
@@ -279,19 +280,19 @@
       "name": "Anúncio: https://atracaodetalentos.totvs.app/guiando/21/banco-de-talentos-estagio-em-banco-de-dados",
       "url": "https://atracaodetalentos.totvs.app/guiando/21/banco-de-talentos-estagio-em-banco-de-dados",
       "status": "error",
-      "message": "robots.txt indisponível; consulta adiada"
+      "message": "Página sem dados estruturados de vaga; revisão necessária"
     },
     {
       "name": "Anúncio: https://atracaodetalentos.totvs.app/guiando/22/banco-de-talentos-estagio-em-desenvolvimento",
       "url": "https://atracaodetalentos.totvs.app/guiando/22/banco-de-talentos-estagio-em-desenvolvimento",
       "status": "error",
-      "message": "robots.txt indisponível; consulta adiada"
+      "message": "Página sem dados estruturados de vaga; revisão necessária"
     },
     {
       "name": "Anúncio: https://atracaodetalentos.totvs.app/guiando/23/banco-de-talentos-estagio-em-infraestrutura",
       "url": "https://atracaodetalentos.totvs.app/guiando/23/banco-de-talentos-estagio-em-infraestrutura",
       "status": "error",
-      "message": "robots.txt indisponível; consulta adiada"
+      "message": "Página sem dados estruturados de vaga; revisão necessária"
     },
     {
       "name": "Anúncio: https://domo.gupy.io/jobs/12562352",
@@ -329,6 +330,12 @@
       "status": "ok"
     },
     {
+      "name": "Anúncio: https://materdei.gupy.io/jobs/13079162",
+      "url": "https://materdei.gupy.io/jobs/13079162",
+      "status": "error",
+      "message": "Página sem dados estruturados de vaga; revisão necessária"
+    },
+    {
       "name": "Anúncio: https://unimedjf.gupy.io/jobs/12266810",
       "url": "https://unimedjf.gupy.io/jobs/12266810",
       "status": "error",
@@ -344,6 +351,17 @@
         "discoveryUrl": "https://www.nerdin.com.br/vaga_emprego/vaga-estagiario-de-anotacao-de-dados-101062.php",
         "mode": "Remoto",
         "directUrls": [],
+        "resolved": false
+      },
+      {
+        "title": "Estágio em Dados",
+        "company": "Hospital Mater Dei",
+        "discoverySource": "Nerdin",
+        "discoveryUrl": "https://www.nerdin.com.br/vaga_emprego/vaga-estagio-em-dados-101688.php",
+        "mode": "Remoto",
+        "directUrls": [
+          "https://materdei.gupy.io/jobs/13079162"
+        ],
         "resolved": false
       },
       {
@@ -365,6 +383,6 @@
         "resolved": false
       }
     ],
-    "unresolved": 3
+    "unresolved": 4
   }
 }
